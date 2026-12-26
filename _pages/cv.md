@@ -25,13 +25,13 @@ Work experience
 
 Professional service
 ======
-- Board member of the International Cognitive Linguistics Association
-- Board member of the German Cognitive Linguistics association
-- Board member of the Association for German Language History (Gesellschaft für Germanistische Sprachgeschichte)
-- Editor-in-chief of [Language and Cognition](https://www.cambridge.org/core/journals/language-and-cognition) (Cambridge University Press)
-- Editor-in-chief of [Constructions](https://constructions.journals.hhu.de/index)
-- Editor-in-chief of the [Yearbook of the German Cognitive Linguistics Association](https://www.degruyter.com/journal/key/gcla/html) (De Gruyter)
-- Member of the editorial board of the book series [Advances in Historical Linguistics](https://langsci-press.org/catalog/series/ahl) (Language Science Press)
+- since 2024: President of the German Cognitive Linguistics association
+- since 2023: Board member of the International Cognitive Linguistics Association
+- since 2022: Board member of the Association for German Language History (Gesellschaft für Germanistische Sprachgeschichte)
+- 2023-2026: Editor-in-chief of [Language and Cognition](https://www.cambridge.org/core/journals/language-and-cognition) (Cambridge University Press)
+- since 2023: Editor-in-chief of [Constructions](https://constructions.journals.hhu.de/index)
+- since 2024: Editor-in-chief of the [Yearbook of the German Cognitive Linguistics Association](https://www.degruyter.com/journal/key/gcla/html) (De Gruyter)
+- since 2024: Member of the editorial board of the book series [Advances in Historical Linguistics](https://langsci-press.org/catalog/series/ahl) (Language Science Press)
 
 
 

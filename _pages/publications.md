@@ -19,6 +19,10 @@ Monographs
 
 Journal papers
 ======
+- Bunzeck, Bastian & Stefan Hartmann. 2026. Sprachmodelle und Sprachwissenschaft: Es ist kompliziert. <i>Mitteilungen des Deutschen Germanistenverbandes</i> 73(4). 316–331.
+
+- Bunzeck, Bastian, Sina Zarrieß, Stefan Hartmann & Elena Lieven. 2026. No usage-based linguistics without language use. <i>Behavioral and Brain Sciences</i>. <a href="https://doi.org/10.1017/S0140525X26104646">doi 10.1017/S0140525X26104646</a>.
+
 - Quick, Antje Endesfelder, Stefan Hartmann & Nikolas Koch. 2026. <i>Speakst du English?</i> Morphological code-mixing in German-English bilingual children. <i>International Journal of Bilingualism</i>. <a href="https://doi.org/10.1177/13670069261475477">open access</a>
 
 - Kuleshova, Svetlana, Aleksandra Ćwiek, Stefan Hartmann, Michael Pleyer, Marta Sibierska, Marek Placiński, Johan Blomberg, Przemysław Żywiczyński & Sławomir Wacewicz. 2026. Exploring the Guessing‐Game Experimental Paradigm: Inferences From Closed‐ Versus Open‐Ended Semantic Space. <i>Cognitive Science</i> 50(3). <a href="https://doi.org/10.1111/cogs.70199">open access</a>.
